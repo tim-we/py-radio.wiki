@@ -15,3 +15,8 @@ You can find an example config [here](https://github.com/tim-we/py-radio/blob/ma
 | `hardware.button.enabled` | boolean | `false` | |
 | `hardware.button.pause` | boolean | `false` | |
 | `hardware.button.skip` | boolean | `true` | |
+
+The library folder should contain the following subfolders:
+    - `music` (should contain media files)
+    - `hosts` (can be empty)
+    - `night` (can be empty)
