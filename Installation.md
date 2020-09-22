@@ -13,4 +13,6 @@
     - `hosts` (can be empty)
     - `night` (can be empty)
 
+    You can find a list of all available config keys [here](https://github.com/tim-we/py-radio/wiki/config.json).
+
 6. Start py-radio via `python3 app.py`
