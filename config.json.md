@@ -4,13 +4,13 @@ You can find an example config [here](https://github.com/tim-we/py-radio/blob/ma
 
 | key | type | default | description |
 | --- | --- | --- | --- |
-| `library`| string / path | (no default) | Path to your music library |
+| `library`| string / path | no default | Path to your music library |
 | `extensions` | list of strings | `[]` | List of extensions you want enabled, e.g. `["tagesschau"]` |
 | `web.enabled` | boolean | `false` | Enable web server (API + interface) |
-| `web.host` | string | `false` | e.g. `"localhost"`, `"inet"` is a special value and will be replaced by your IP |
-| `web.port` | integer | `false` | should be > 1024 |
+| `web.host` | string | `"inet"` | e.g. `"localhost"`, `"inet"` is a special value and will be replaced by your IP |
+| `web.port` | integer | `6969` | should be > 1024 |
 | `telegram.enabled` | boolean | `false` | |
-| `telegram.token` | string | (no default) | |
+| `telegram.token` | string | no default | Telegram API token. Required if `telegram.enabled` is `true`.  |
 | `telegram.users` | list of strings | `[]` | |
 | `hardware.button.enabled` | boolean | `false` | |
 | `hardware.button.pause` | boolean | `false` | |
