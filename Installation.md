@@ -6,7 +6,10 @@
 3. Install required python packages:
 `pip3 install -r requirements.txt`
 
-4. Make sure ffmpeg is installed and added to your PATH variable. PortAudio might also be required. On Ubuntu you can install these packages using: `sudo apt install ffmpeg libportaudio2`
+4. Make sure ffmpeg is installed and added to your PATH variable. PortAudio might also be required. On Ubuntu you can install these packages using: `sudo apt install ffmpeg`.
+You might also need the following packages: 
+    - `libportaudio2`
+    - `libatlas-base-dev`
 
 5. Create a `config.json` file in the py-radio root directory and specify the library folder location. See [config.example.json](https://github.com/tim-we/py-radio/blob/master/config.example.json) for an example. The library folder should contain the following subfolders:
     - `music` (should contain media files)
