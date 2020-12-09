@@ -1,6 +1,8 @@
 1. Make sure you have Python 3.8 or greater installed (>=3.6 might also work but has not been tested)
 
-2. Create a [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) called `.venv`. If your IDE does not activate the environment automatically you can do so manually:
+2. Create a [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) called `.venv` and activate it:
+    - on macOS and Linux: `python3 -m venv .venv`
+    - if your IDE does not activate the environment automatically you can do so manually:
 `source .venv/bin/activate`
 
 3. Install required python packages:
@@ -12,11 +14,19 @@ You might also need the following packages:
     - `libatlas-base-dev`
     - `pulseaudio`
 
-5. Create a `config.json` file in the py-radio root directory and specify the library folder location. See [config.example.json](https://github.com/tim-we/py-radio/blob/master/config.example.json) for an example. The library folder should contain the following subfolders:
+5. Build the web interface:
+    ```
+    cd web
+    npm install
+    npm run build:production
+    cd ..
+    ```
+
+6. Create a `config.json` file in the py-radio root directory and specify the library folder location. See [config.example.json](https://github.com/tim-we/py-radio/blob/master/config.example.json) for an example. The library folder should contain the following subfolders:
     - `music` (should contain media files)
     - `hosts` (can be empty)
     - `night` (can be empty)
 
     You can find a list of all available config keys [here](https://github.com/tim-we/py-radio/wiki/config.json).
 
-6. Start py-radio via `python3 app.py`
+7. Start py-radio via `python3 app.py`
