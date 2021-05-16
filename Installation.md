@@ -32,3 +32,6 @@ You might also need the following packages:
     You can find a list of all available config keys [here](https://github.com/tim-we/py-radio/wiki/config.json).
 
 7. Start py-radio via `python3 app.py`
+
+8. (_Optional_) Serve web interface on a port below 1024:
+    `sudo iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-ports 6969`
