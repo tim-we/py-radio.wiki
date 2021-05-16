@@ -1,7 +1,7 @@
 1. Make sure you have Python 3.8 or greater installed (>=3.6 might also work but has not been tested)
 
 2. Create a [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) called `.venv` and activate it:
-    - on macOS and Linux: `python3 -m venv .venv`
+    - on Linux and macOS: `python3 -m venv .venv`
     - if your IDE does not activate the environment automatically you can do so manually:
 `source .venv/bin/activate`
 
@@ -15,6 +15,8 @@ You might also need the following packages:
     - `pulseaudio`
 
 5. Build the web interface:
+    - Make sure you have node.js and the node package manager (npm) (`sudo apt install nodejs npm`)
+    - run
     ```
     cd web
     npm install
